@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useEffect, useMemo, useRef, useState } from "react";
+import LanguageToggle from "../components/LanguageToggle";
 
 const RANKS_2V2 = [
   "Silver I",
