@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { isAdminAuthenticated } from "../../../lib/auth";
 import { DEFAULT_PRICES, ensureSchema, getDbPool } from "../../../lib/db";
+export const dynamic = "force-dynamic";
 
 export async function GET() {
   try {
