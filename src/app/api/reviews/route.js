@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { isAdminAuthenticated } from "../../../lib/auth";
 import { ensureSchema, getDbPool } from "../../../lib/db";
-
+export const dynamic = "force-dynamic";
 const reviewCooldown = new Map();
 
 export async function GET(request) {
