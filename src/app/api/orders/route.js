@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 import { Resend } from "resend";
 import { isAdminAuthenticated } from "../../../lib/auth";
 import { ensureSchema, getDbPool } from "../../../lib/db";
-
+export const dynamic = "force-dynamic";
 const recentIpSubmissions = new Map();
 
 export async function GET() {
